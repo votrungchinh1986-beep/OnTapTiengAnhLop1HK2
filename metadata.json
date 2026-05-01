@@ -1,0 +1,12 @@
+{
+  "name": "Bảo An English Adventure",
+  "description": "Ứng dụng học tiếng Anh tương tác dành cho Võ Nhật Bảo An (Lớp 1A2) theo giáo trình Global Success - TH Trần Quốc Toản.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Tutor",
+    "Interactive Lessons",
+    "Progress Dashboard"
+  ]
+}
